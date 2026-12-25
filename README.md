@@ -1,2 +1,22 @@
-# Web-Devploment-Project
-This repository contains all my web development projects, created as I learn and improve my skills. Each project represents my practice, learning, and progress in web development. I'll keep adding new projects here as I explore HTML, CSS, JavaScript, and other web technologies.
+# 5 Stand-Up Comedians Website 🎤
+
+A basic website project featuring five stand-up comedians, created using HTML5. This project showcases information about different comedians through a simple and structured webpage.
+
+## Features
+- Introduction to five stand-up comedians.
+- Individual sections for comedian information.
+- Structured content using HTML elements.
+- Simple and easy-to-navigate layout.
+
+## Tech Stack
+- HTML5
+
+## What I Learned
+- HTML page structure.
+- Working with headings, paragraphs, links, and images.
+- Organizing webpage content using semantic HTML.
+- Creating multiple content sections.
+- Building a basic website from scratch.
+
+## Purpose
+Created as an HTML learning project to practice fundamental web development concepts and improve my understanding of webpage structure and content organization.
